@@ -1,0 +1,99 @@
+/**
+ * Create Assessment Page Styles
+ * Design: Based on Figma complaint details design
+ * Color Scheme: OBIR Design System
+ */
+
+.create-assessment-page {
+  background-color: #F9FAFB;
+  min-height: 100vh;
+  padding: 0;
+}
+
+/* Page Header */
+.page-header-section {
+  background-color: transparent;
+  padding: 24px 32px;  
+  margin-bottom: 0;
+}
+
+.page-header-wrapper {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 100%;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 24px 12px;
+  background: transparent;
+  border: none;
+  color: #627084;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 0;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.back-link:hover {
+  color: #1D2530;
+  background-color: #F9FAFB;
+  border-radius: 6px;
+}
+
+.back-link svg {
+  width: 20px;
+  height: 20px;
+}
+
+.page-header-content {
+  margin-top: 0;
+  flex: 1;
+}
+
+.page-main-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #020817;
+  margin: 0 0 8px 0;
+  line-height: 1.2;
+}
+
+.page-subtitle {
+  font-size: 16px;
+  color: #627084;
+  margin: 0;
+  line-height: 1;
+}
+
+/* Form Content */
+.form-content-wrapper {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 32px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .page-header-section {
+    padding: 16px 20px;
+  }
+
+  .page-main-title {
+    font-size: 24px;
+  }
+
+  .page-subtitle {
+    font-size: 14px;
+  }
+
+  .form-content-wrapper {
+    padding: 20px 16px;
+  }
+}

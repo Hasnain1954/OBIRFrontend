@@ -1,0 +1,42 @@
+{
+  "name": "obir-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OBIR Frontend - Micro Frontend Architecture with Module Federation",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "pnpm run --parallel --filter './packages/*' dev",
+    "build": "pnpm run --filter './packages/*' build",
+    "test": "pnpm run --filter './packages/*' test",
+    "lint": "pnpm run --filter './packages/*' lint",
+    "typecheck": "pnpm run --filter './packages/*' typecheck",
+    "clean": "pnpm run --filter './packages/*' clean && rm -rf node_modules",
+    "shell:dev": "pnpm --filter shell-app dev",
+    "assessment:dev": "pnpm --filter assessment-app dev",
+    "range:dev": "pnpm --filter range-app dev",
+    "plan:dev": "pnpm --filter plan-app dev",
+    "workflow:dev": "pnpm --filter workflow-app dev",
+    "reporting:dev": "pnpm --filter reporting-app dev",
+    "admin:dev": "pnpm --filter admin-app dev"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.56.0",
+    "eslint-config-airbnb": "^19.0.4",
+    "eslint-config-airbnb-typescript": "^17.1.0",
+    "eslint-plugin-import": "^2.29.1",
+    "eslint-plugin-jsx-a11y": "^6.8.0",
+    "eslint-plugin-react": "^7.33.2",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "eslint-plugin-security": "^2.1.0",
+    "prettier": "^3.2.4",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}

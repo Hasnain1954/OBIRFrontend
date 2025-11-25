@@ -1,0 +1,60 @@
+.obir-input-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.obir-input-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-primary, #212529);
+}
+
+.obir-input-required {
+  color: var(--color-danger, #dc3545);
+  margin-left: 0.25rem;
+}
+
+.obir-input {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: var(--color-text-primary, #212529);
+  background-color: #F9FAFB;
+  border: 1px solid #E2E8F0;
+  border-radius: var(--border-radius, 0.25rem);
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.obir-input:focus {
+  outline: none;
+  border-color: var(--color-primary, #0056b3);
+  box-shadow: 0 0 0 0.2rem rgba(0, 86, 179, 0.25);
+}
+
+.obir-input--error {
+  border-color: var(--color-danger, #dc3545);
+}
+
+.obir-input--error:focus {
+  box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+.obir-input:disabled {
+  background-color: var(--color-bg-secondary, #f8f9fa);
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.obir-input-error {
+  font-size: 0.875rem;
+  color: var(--color-danger, #dc3545);
+  margin-top: 0.25rem;
+}
+
+.obir-input-helper {
+  font-size: 0.875rem;
+  color: var(--color-text-secondary, #6c757d);
+  margin-top: 0.25rem;
+}

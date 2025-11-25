@@ -1,0 +1,17 @@
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\obj\Debug\net8.0\OBIRClientManagementInfrastructure.csproj.AssemblyReference.cache
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\obj\Debug\net8.0\OBIRClientManagementInfrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\obj\Debug\net8.0\OBIRClientManagementInfrastructure.AssemblyInfoInputs.cache
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\obj\Debug\net8.0\OBIRClientManagementInfrastructure.AssemblyInfo.cs
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\obj\Debug\net8.0\OBIRClientManagementInfrastructure.csproj.CoreCompileInputs.cache
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\bin\Debug\net8.0\OBIRClientManagementInfrastructure.deps.json
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\bin\Debug\net8.0\OBIRClientManagementInfrastructure.runtimeconfig.json
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\bin\Debug\net8.0\OBIRClientManagementInfrastructure.dll
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\bin\Debug\net8.0\OBIRClientManagementInfrastructure.pdb
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\bin\Debug\net8.0\OBIRClientManagementEntity.dll
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\bin\Debug\net8.0\OBIRClientManagementEntity.pdb
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\obj\Debug\net8.0\OBIRClie.49CDDD79.Up2Date
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\obj\Debug\net8.0\OBIRClientManagementInfrastructure.dll
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\obj\Debug\net8.0\refint\OBIRClientManagementInfrastructure.dll
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\obj\Debug\net8.0\OBIRClientManagementInfrastructure.pdb
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\obj\Debug\net8.0\OBIRClientManagementInfrastructure.genruntimeconfig.cache
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementInfrastructure\obj\Debug\net8.0\ref\OBIRClientManagementInfrastructure.dll

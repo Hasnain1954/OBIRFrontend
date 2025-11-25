@@ -1,0 +1,23 @@
+/**
+ * Shared Form Styles
+ * Common styles used across form pages in Assessment and Range modules
+ * These classes should be imported by all form pages to avoid duplication
+ */
+
+/* Form Actions Base Class */
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 32px;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 24px;
+  border-top: 1px solid #E2E8F0;
+}
+
+/* Responsive Design for Forms */
+@media (max-width: 768px) {
+  .form-actions {
+    flex-direction: column;
+  }
+}

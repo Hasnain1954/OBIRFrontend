@@ -1,0 +1,12 @@
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementEntity\bin\Debug\net8.0\OBIRClientManagementEntity.deps.json
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementEntity\bin\Debug\net8.0\OBIRClientManagementEntity.dll
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementEntity\bin\Debug\net8.0\OBIRClientManagementEntity.pdb
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementEntity\obj\Debug\net8.0\OBIRClientManagementEntity.csproj.AssemblyReference.cache
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementEntity\obj\Debug\net8.0\OBIRClientManagementEntity.GeneratedMSBuildEditorConfig.editorconfig
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementEntity\obj\Debug\net8.0\OBIRClientManagementEntity.AssemblyInfoInputs.cache
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementEntity\obj\Debug\net8.0\OBIRClientManagementEntity.AssemblyInfo.cs
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementEntity\obj\Debug\net8.0\OBIRClientManagementEntity.csproj.CoreCompileInputs.cache
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementEntity\obj\Debug\net8.0\OBIRClientManagementEntity.dll
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementEntity\obj\Debug\net8.0\refint\OBIRClientManagementEntity.dll
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementEntity\obj\Debug\net8.0\OBIRClientManagementEntity.pdb
+D:\OBIR-Project\obir-backend\OBIRClientManagement\OBIRClientManagementEntity\obj\Debug\net8.0\ref\OBIRClientManagementEntity.dll

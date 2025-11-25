@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "SFiTOT4XfIk=",
+  "success": true,
+  "projectFilePath": "D:\\OBIR-Project\\obir-backend\\OBIRClientManagement\\OBIRClientManagementEntity\\OBIRClientManagementEntity.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\hasnain.ahmad\\.nuget\\packages\\fluentvalidation\\11.9.0\\fluentvalidation.11.9.0.nupkg.sha512"
+  ],
+  "logs": []
+}

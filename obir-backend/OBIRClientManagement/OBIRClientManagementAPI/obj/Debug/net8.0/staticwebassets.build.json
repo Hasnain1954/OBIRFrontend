@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "DSc+iWkSrySDU5AHSJmOP7YJL481V9fpGTeVrHC+Dhs=",
+  "Source": "OBIRClientManagementAPI",
+  "BasePath": "_content/OBIRClientManagementAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

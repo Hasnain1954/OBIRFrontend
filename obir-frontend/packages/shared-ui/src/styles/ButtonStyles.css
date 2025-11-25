@@ -1,0 +1,232 @@
+/**
+ * Shared Button Styles
+ * Common button styles used across all modules (Assessment, Range, Plan, Workflow, etc.)
+ * These classes should be imported by all form pages to ensure consistent button appearance
+ */
+
+/* Cancel Button */
+.btn-cancel {
+  padding: 10px 20px;
+  background-color: #E2E8F0;
+  color: #1D2530;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-cancel:hover {
+  background-color: #D1D5DB;
+  color: #020817;
+}
+
+.btn-cancel:active {
+  background-color: #C7CBD3;
+}
+
+.btn-cancel:disabled {
+  background-color: #F9FAFB;
+  color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+/* Draft Button */
+.btn-draft {
+  padding: 10px 20px;
+  background-color: #E2E8F0;
+  color: #1D2530;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-draft:hover {
+  background-color: #D1D5DB;
+  color: #020817;
+}
+
+.btn-draft:active {
+  background-color: #C7CBD3;
+}
+
+.btn-draft:disabled {
+  background-color: #F9FAFB;
+  color: #D1D5DB;
+  cursor: not-allowed;
+}
+
+/* Submit/Save Button (Primary) */
+.btn-submit,
+.btn-primary {
+  padding: 10px 20px;
+  background: linear-gradient(to right, #648A33 0%, #8ACC33 100%);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-submit:hover,
+.btn-primary:hover {
+  background: linear-gradient(to right, #5D9121 0%, #648A33 100%);
+  box-shadow: 0 4px 8px rgba(100, 138, 51, 0.2);
+}
+
+.btn-submit:active,
+.btn-primary:active {
+  background: linear-gradient(to right, #567A26 0%, #5D9121 100%);
+}
+
+.btn-submit:disabled,
+.btn-primary:disabled {
+  background: linear-gradient(to right, #A0B88F 0%, #A0B88F 100%);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Approve Button */
+.btn-approve {
+  padding: 10px 20px;
+  background: linear-gradient(to right, #648A33 0%, #8ACC33 100%);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-approve:hover {
+  background: linear-gradient(to right, #5D9121 0%, #648A33 100%);
+  box-shadow: 0 4px 8px rgba(100, 138, 51, 0.2);
+}
+
+.btn-approve:active {
+  background: linear-gradient(to right, #567A26 0%, #5D9121 100%);
+}
+
+.btn-approve:disabled {
+  background: linear-gradient(to right, #A0B88F 0%, #A0B88F 100%);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Return Button */
+.btn-return {
+  padding: 10px 20px;
+  background-color: #FFFFFF;
+  color: #EA580C;
+  border: 1px solid #EA580C;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-return:hover {
+  background-color: #FFF7ED;
+  border-color: #E24646;
+  color: #E24646;
+}
+
+.btn-return:active {
+  background-color: #FFEAD5;
+}
+
+.btn-return:disabled {
+  background-color: #F9FAFB;
+  color: #D1D5DB;
+  border-color: #E2E8F0;
+  cursor: not-allowed;
+}
+
+/* Reject Button */
+.btn-reject {
+  padding: 10px 20px;
+  background-color: #FEF2F2;
+  color: #E24646;
+  border: 1px solid #E24646;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-reject:hover {
+  background-color: #FDEBEB;
+  border-color: #C73030;
+  color: #C73030;
+}
+
+.btn-reject:active {
+  background-color: #FBE0E0;
+}
+
+.btn-reject:disabled {
+  background-color: #F9FAFB;
+  color: #D1D5DB;
+  border-color: #E2E8F0;
+  cursor: not-allowed;
+}
+
+/* Secondary Button */
+.btn-secondary {
+  padding: 10px 20px;
+  background-color: #FFFFFF;
+  color: #1D2530;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #F9FAFB;
+  border-color: #627084;
+  color: #020817;
+}
+
+.btn-secondary:active {
+  background-color: #F3F4F6;
+}
+
+.btn-secondary:disabled {
+  background-color: #F9FAFB;
+  color: #D1D5DB;
+  border-color: #E2E8F0;
+  cursor: not-allowed;
+}
+
+/* Responsive Design for Buttons */
+@media (max-width: 768px) {
+  .btn-cancel,
+  .btn-draft,
+  .btn-submit,
+  .btn-primary,
+  .btn-approve,
+  .btn-return,
+  .btn-reject,
+  .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+}
